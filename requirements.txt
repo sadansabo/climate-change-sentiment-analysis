@@ -1,0 +1,5 @@
+joblib
+gradio
+pandas
+scikit-learn
+nltk
