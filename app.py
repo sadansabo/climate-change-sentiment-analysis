@@ -6,13 +6,8 @@ import string
 import nltk
 from nltk.corpus import stopwords
 
-# Download stopwords if not already downloaded
-try:
-    nltk.data.find('corpora/stopwords')
-except nltk.downloader.DownloadError:
-    nltk.download('stopwords')
-except LookupError:
-    nltk.download('stopwords')
+# Download stopwords resource
+nltk.download('stopwords')
 
 stop_words = set(stopwords.words('english'))
 
